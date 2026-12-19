@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "romanurdulens-ai"
+version = "1.0.0"
+description = "Roman Urdu (Latin-script Urdu) analysis toolkit: normalization, token-level Roman Urdu/English code-switch language ID, lexicon sentiment with negation handling, Urdu-script transliteration, batch CSV/JSONL reports. Pure Python, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = [
+    "nlp",
+    "roman-urdu",
+    "urdu",
+    "sentiment-analysis",
+    "code-switching",
+    "language-identification",
+    "transliteration",
+    "python",
+]
+# The toolkit itself has zero runtime dependencies (pure stdlib).
+dependencies = []
+
+[project.optional-dependencies]
+demo = ["Pillow>=10"]
+
+[project.scripts]
+romanurdulens = "romanurdulens.cli:main"
+
+[tool.setuptools]
+packages = ["romanurdulens"]
