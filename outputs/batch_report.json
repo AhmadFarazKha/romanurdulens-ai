@@ -1,0 +1,2995 @@
+{
+  "aggregate": {
+    "documents": 24,
+    "sentiment_distribution": {
+      "positive": {
+        "count": 10,
+        "share": 0.4167
+      },
+      "negative": {
+        "count": 9,
+        "share": 0.375
+      },
+      "neutral": {
+        "count": 5,
+        "share": 0.2083
+      }
+    },
+    "mean_sentiment_score": 0.0735,
+    "mean_code_switch_ratio": 0.1166,
+    "mean_roman_urdu_ratio": 0.8834,
+    "total_tokens": 296,
+    "roman_urdu_tokens": 241,
+    "english_tokens": 33,
+    "unknown_tokens": 22,
+    "mean_transliteration_coverage": 0.6683,
+    "top_terms": [
+      {
+        "term": "quality",
+        "count": 5
+      },
+      {
+        "term": "delivery",
+        "count": 3
+      },
+      {
+        "term": "achi",
+        "count": 3
+      },
+      {
+        "term": "theek",
+        "count": 3
+      },
+      {
+        "term": "product",
+        "count": 2
+      },
+      {
+        "term": "jaldi",
+        "count": 2
+      },
+      {
+        "term": "cheez",
+        "count": 2
+      },
+      {
+        "term": "bilkul",
+        "count": 2
+      },
+      {
+        "term": "paisa",
+        "count": 2
+      },
+      {
+        "term": "dobara",
+        "count": 2
+      },
+      {
+        "term": "kabhi",
+        "count": 2
+      },
+      {
+        "term": "bhai",
+        "count": 2
+      },
+      {
+        "term": "din",
+        "count": 2
+      },
+      {
+        "term": "customer",
+        "count": 2
+      },
+      {
+        "term": "service",
+        "count": 2
+      }
+    ]
+  },
+  "results": [
+    {
+      "id": "1",
+      "text": "Bohattt acha product hai, quality zabardast aur delivery bhi jaldi ho gayi. Highly recommended!",
+      "normalized": "bohat acha product hai quality zabardast aur delivery bhi jaldi ho gayi highly recommended",
+      "language": {
+        "tokens": 14,
+        "roman_urdu_tokens": 11,
+        "english_tokens": 3,
+        "unknown_tokens": 0,
+        "code_switch_ratio": 0.2143,
+        "roman_urdu_ratio": 0.7857,
+        "switch_points": 3,
+        "token_languages": [
+          {
+            "token": "bohat",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "acha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "product",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "quality",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "zabardast",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aur",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "delivery",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "jaldi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ho",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "gayi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "highly",
+            "lang": "en",
+            "source": "char-cues",
+            "confidence": 0.75
+          },
+          {
+            "token": "recommended",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9667,
+        "raw_score": 5.1,
+        "sentiment_tokens": 3,
+        "contributions": [
+          {
+            "token": "acha",
+            "base": 1.2,
+            "multiplier": 1.5,
+            "negated": false,
+            "final": 1.8
+          },
+          {
+            "token": "zabardast",
+            "base": 2.0,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 2.0
+          },
+          {
+            "token": "recommended",
+            "base": 1.3,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 1.3
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "بہت اچھا پروڈکٹ ہے, کوالٹی زبردست اور ڈیلیوری بھی جلدی ہو گئی. highly recommended!",
+        "known_words": 12,
+        "unknown_words": 2,
+        "coverage": 0.8571,
+        "unknown": [
+          "highly",
+          "recommended"
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "text": "Ye cheez bilkul bekar hai, paisa zaya ho gaya. Dobara kabhi nahi loon ga.",
+      "normalized": "ye cheez bilkul bekar hai paisa zaya ho gaya dobara kabhi nahi loon ga",
+      "language": {
+        "tokens": 14,
+        "roman_urdu_tokens": 14,
+        "english_tokens": 0,
+        "unknown_tokens": 0,
+        "code_switch_ratio": 0.0,
+        "roman_urdu_ratio": 1.0,
+        "switch_points": 0,
+        "token_languages": [
+          {
+            "token": "ye",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "cheez",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bilkul",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bekar",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "paisa",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "zaya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ho",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "gaya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "dobara",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "kabhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "nahi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "loon",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ga",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7334,
+        "raw_score": -2.34,
+        "sentiment_tokens": 1,
+        "contributions": [
+          {
+            "token": "bekar",
+            "base": -1.8,
+            "multiplier": 1.3,
+            "negated": false,
+            "final": -2.34
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "یہ چیز بالکل بیکار ہے, پیسہ zaya ہو گیا. dobara kabhi نہیں loon ga.",
+        "known_words": 9,
+        "unknown_words": 5,
+        "coverage": 0.6429,
+        "unknown": [
+          "zaya",
+          "dobara",
+          "kabhi",
+          "loon",
+          "ga"
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "text": "Bhai parcel kab aaye ga? Order kiye hue teen din ho gaye hain.",
+      "normalized": "bhai parcel kab aaye ga order kiye hue teen din ho gaye hain",
+      "language": {
+        "tokens": 13,
+        "roman_urdu_tokens": 11,
+        "english_tokens": 0,
+        "unknown_tokens": 2,
+        "code_switch_ratio": 0.0,
+        "roman_urdu_ratio": 1.0,
+        "switch_points": 0,
+        "token_languages": [
+          {
+            "token": "bhai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "parcel",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "kab",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aaye",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ga",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "order",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "kiye",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "hue",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "teen",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "din",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ho",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "gaye",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hain",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "raw_score": 0.0,
+        "sentiment_tokens": 0,
+        "contributions": []
+      },
+      "transliteration": {
+        "urdu_text": "بھائی parcel کب aaye ga? آرڈر kiye hue teen دن ہو gaye ہیں.",
+        "known_words": 6,
+        "unknown_words": 7,
+        "coverage": 0.4615,
+        "unknown": [
+          "parcel",
+          "aaye",
+          "ga",
+          "kiye",
+          "hue",
+          "teen",
+          "gaye"
+        ]
+      }
+    },
+    {
+      "id": "4",
+      "text": "Packing achi thi lekin product ki quality itni achi nahi hai jitna socha tha.",
+      "normalized": "packing achi thi lekin product ki quality itni achi nahi hai jitna socha tha",
+      "language": {
+        "tokens": 14,
+        "roman_urdu_tokens": 11,
+        "english_tokens": 2,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.1538,
+        "roman_urdu_ratio": 0.8462,
+        "switch_points": 3,
+        "token_languages": [
+          {
+            "token": "packing",
+            "lang": "en",
+            "source": "char-cues",
+            "confidence": 0.75
+          },
+          {
+            "token": "achi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "thi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "lekin",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "product",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "ki",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "quality",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "itni",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.75
+          },
+          {
+            "token": "achi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "nahi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "jitna",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.75
+          },
+          {
+            "token": "socha",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "tha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.048,
+        "raw_score": 0.12,
+        "sentiment_tokens": 2,
+        "contributions": [
+          {
+            "token": "achi",
+            "base": 1.2,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 1.2
+          },
+          {
+            "token": "achi",
+            "base": 1.2,
+            "multiplier": 1.0,
+            "negated": true,
+            "final": -1.08
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "packing اچھی تھی لیکن پروڈکٹ کی کوالٹی itni اچھی نہیں ہے jitna socha تھا.",
+        "known_words": 10,
+        "unknown_words": 4,
+        "coverage": 0.7143,
+        "unknown": [
+          "packing",
+          "itni",
+          "jitna",
+          "socha"
+        ]
+      }
+    },
+    {
+      "id": "5",
+      "text": "Super fast delivery aur customer service bohat polite hai. Shukriya!",
+      "normalized": "super fast delivery aur customer service bohat polite hai shukriya",
+      "language": {
+        "tokens": 10,
+        "roman_urdu_tokens": 7,
+        "english_tokens": 2,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.2222,
+        "roman_urdu_ratio": 0.7778,
+        "switch_points": 3,
+        "token_languages": [
+          {
+            "token": "super",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "fast",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "delivery",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aur",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "customer",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "service",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bohat",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "polite",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "shukriya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9443,
+        "raw_score": 4.44,
+        "sentiment_tokens": 3,
+        "contributions": [
+          {
+            "token": "fast",
+            "base": 0.9,
+            "multiplier": 1.6,
+            "negated": false,
+            "final": 1.44
+          },
+          {
+            "token": "polite",
+            "base": 1.2,
+            "multiplier": 1.5,
+            "negated": false,
+            "final": 1.8
+          },
+          {
+            "token": "shukriya",
+            "base": 1.2,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 1.2
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "super fast ڈیلیوری اور کسٹمر سروس بہت polite ہے. شکریہ!",
+        "known_words": 7,
+        "unknown_words": 3,
+        "coverage": 0.7,
+        "unknown": [
+          "super",
+          "fast",
+          "polite"
+        ]
+      }
+    },
+    {
+      "id": "6",
+      "text": "Assalam o alaikum, kya ye wala size available hai? Mujhe kal chahiye.",
+      "normalized": "assalam o alaikum kya ye wala size available hai mujhe kal chahiye",
+      "language": {
+        "tokens": 12,
+        "roman_urdu_tokens": 9,
+        "english_tokens": 0,
+        "unknown_tokens": 3,
+        "code_switch_ratio": 0.0,
+        "roman_urdu_ratio": 1.0,
+        "switch_points": 0,
+        "token_languages": [
+          {
+            "token": "assalam",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "o",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "alaikum",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "kya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ye",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "wala",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "size",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "available",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "mujhe",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "kal",
+            "lang": "ur",
+            "source": "ambiguous-context",
+            "confidence": 0.7
+          },
+          {
+            "token": "chahiye",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "raw_score": 0.0,
+        "sentiment_tokens": 0,
+        "contributions": []
+      },
+      "transliteration": {
+        "urdu_text": "assalam o alaikum, کیا یہ والا سائز available ہے? mujhe کل چاہیے.",
+        "known_words": 7,
+        "unknown_words": 5,
+        "coverage": 0.5833,
+        "unknown": [
+          "assalam",
+          "o",
+          "alaikum",
+          "available",
+          "mujhe"
+        ]
+      }
+    },
+    {
+      "id": "7",
+      "text": "Price thora zyada hai magar quality dekh kar paisa wasool lagta hai.",
+      "normalized": "price thora zyada hai magar quality dekh kar paisa wasool lagta hai",
+      "language": {
+        "tokens": 12,
+        "roman_urdu_tokens": 11,
+        "english_tokens": 1,
+        "unknown_tokens": 0,
+        "code_switch_ratio": 0.0833,
+        "roman_urdu_ratio": 0.9167,
+        "switch_points": 1,
+        "token_languages": [
+          {
+            "token": "price",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "thora",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "zyada",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "magar",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "quality",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "dekh",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.65
+          },
+          {
+            "token": "kar",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "paisa",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "wasool",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "lagta",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "raw_score": 0.0,
+        "sentiment_tokens": 0,
+        "contributions": []
+      },
+      "transliteration": {
+        "urdu_text": "price تھوڑا زیادہ ہے مگر کوالٹی dekh کر پیسہ wasool lagta ہے.",
+        "known_words": 8,
+        "unknown_words": 4,
+        "coverage": 0.6667,
+        "unknown": [
+          "price",
+          "dekh",
+          "wasool",
+          "lagta"
+        ]
+      }
+    },
+    {
+      "id": "8",
+      "text": "Ghatiya quality, pehle din hi toota hua mila. Very disappointed.",
+      "normalized": "ghatiya quality pehle din hi toota hua mila very disappointed",
+      "language": {
+        "tokens": 10,
+        "roman_urdu_tokens": 7,
+        "english_tokens": 2,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.2222,
+        "roman_urdu_ratio": 0.7778,
+        "switch_points": 1,
+        "token_languages": [
+          {
+            "token": "ghatiya",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.65
+          },
+          {
+            "token": "quality",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "pehle",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "din",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "toota",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.85
+          },
+          {
+            "token": "hua",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "mila",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "very",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "disappointed",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -0.983,
+        "raw_score": -5.95,
+        "sentiment_tokens": 3,
+        "contributions": [
+          {
+            "token": "ghatiya",
+            "base": -1.9,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": -1.9
+          },
+          {
+            "token": "toota",
+            "base": -1.5,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": -1.5
+          },
+          {
+            "token": "disappointed",
+            "base": -1.7,
+            "multiplier": 1.5,
+            "negated": false,
+            "final": -2.55
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "گھٹیا کوالٹی, پہلے دن hi ٹوٹا hua ملا. very disappointed.",
+        "known_words": 6,
+        "unknown_words": 4,
+        "coverage": 0.6,
+        "unknown": [
+          "hi",
+          "hua",
+          "very",
+          "disappointed"
+        ]
+      }
+    },
+    {
+      "id": "9",
+      "text": "Yaar battery bohat jaldi khatam ho jati hai, koi hal batao.",
+      "normalized": "yaar battery bohat jaldi khatam ho jati hai koi hal batao",
+      "language": {
+        "tokens": 11,
+        "roman_urdu_tokens": 10,
+        "english_tokens": 1,
+        "unknown_tokens": 0,
+        "code_switch_ratio": 0.0909,
+        "roman_urdu_ratio": 0.9091,
+        "switch_points": 2,
+        "token_languages": [
+          {
+            "token": "yaar",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "battery",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "bohat",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "jaldi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "khatam",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ho",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "jati",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "koi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hal",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "batao",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "raw_score": 0.0,
+        "sentiment_tokens": 0,
+        "contributions": []
+      },
+      "transliteration": {
+        "urdu_text": "yaar بیٹری بہت جلدی khatam ہو jati ہے, کوئی hal بتاؤ.",
+        "known_words": 7,
+        "unknown_words": 4,
+        "coverage": 0.6364,
+        "unknown": [
+          "yaar",
+          "khatam",
+          "jati",
+          "hal"
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "text": "Maza aa gaya! Rang bhi pyara hai aur kapra bhi naram hai.",
+      "normalized": "maza aa gaya rang bhi pyara hai aur kapra bhi naram hai",
+      "language": {
+        "tokens": 12,
+        "roman_urdu_tokens": 11,
+        "english_tokens": 0,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.0,
+        "roman_urdu_ratio": 1.0,
+        "switch_points": 0,
+        "token_languages": [
+          {
+            "token": "maza",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aa",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.65
+          },
+          {
+            "token": "gaya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "rang",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "pyara",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aur",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "kapra",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "bhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "naram",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8854,
+        "raw_score": 3.5,
+        "sentiment_tokens": 3,
+        "contributions": [
+          {
+            "token": "maza",
+            "base": 1.4,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 1.4
+          },
+          {
+            "token": "pyara",
+            "base": 1.4,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 1.4
+          },
+          {
+            "token": "naram",
+            "base": 0.7,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 0.7
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "مزہ aa گیا! رنگ بھی پیارا ہے اور kapra بھی نرم ہے.",
+        "known_words": 10,
+        "unknown_words": 2,
+        "coverage": 0.8333,
+        "unknown": [
+          "aa",
+          "kapra"
+        ]
+      }
+    },
+    {
+      "id": "11",
+      "text": "Delivery late thi aur box bhi ganda tha, lekin andar cheez theek nikli.",
+      "normalized": "delivery late thi aur box bhi ganda tha lekin andar cheez theek nikli",
+      "language": {
+        "tokens": 13,
+        "roman_urdu_tokens": 10,
+        "english_tokens": 1,
+        "unknown_tokens": 2,
+        "code_switch_ratio": 0.0909,
+        "roman_urdu_ratio": 0.9091,
+        "switch_points": 2,
+        "token_languages": [
+          {
+            "token": "delivery",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "late",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "thi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aur",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "box",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "bhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ganda",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "tha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "lekin",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "andar",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "cheez",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "theek",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.75
+          },
+          {
+            "token": "nikli",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5649,
+        "raw_score": -1.6,
+        "sentiment_tokens": 3,
+        "contributions": [
+          {
+            "token": "late",
+            "base": -0.9,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": -0.9
+          },
+          {
+            "token": "ganda",
+            "base": -1.5,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": -1.5
+          },
+          {
+            "token": "theek",
+            "base": 0.8,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 0.8
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "ڈیلیوری late تھی اور box بھی گندا تھا, لیکن اندر چیز ٹھیک nikli.",
+        "known_words": 10,
+        "unknown_words": 3,
+        "coverage": 0.7692,
+        "unknown": [
+          "late",
+          "box",
+          "nikli"
+        ]
+      }
+    },
+    {
+      "id": "12",
+      "text": "Kal shaam ko milte hain, chai meri taraf se. Theek hai na?",
+      "normalized": "kal shaam ko milte hain chai meri taraf se theek hai na",
+      "language": {
+        "tokens": 12,
+        "roman_urdu_tokens": 11,
+        "english_tokens": 0,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.0,
+        "roman_urdu_ratio": 1.0,
+        "switch_points": 0,
+        "token_languages": [
+          {
+            "token": "kal",
+            "lang": "ur",
+            "source": "ambiguous-context",
+            "confidence": 0.7
+          },
+          {
+            "token": "shaam",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ko",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "milte",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.75
+          },
+          {
+            "token": "hain",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "chai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "meri",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "taraf",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "se",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "theek",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.75
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "na",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -0.2803,
+        "raw_score": -0.72,
+        "sentiment_tokens": 1,
+        "contributions": [
+          {
+            "token": "theek",
+            "base": 0.8,
+            "multiplier": 1.0,
+            "negated": true,
+            "final": -0.72
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "کل شام کو milte ہیں, چائے meri taraf سے. ٹھیک ہے نہ?",
+        "known_words": 9,
+        "unknown_words": 3,
+        "coverage": 0.75,
+        "unknown": [
+          "milte",
+          "meri",
+          "taraf"
+        ]
+      }
+    },
+    {
+      "id": "13",
+      "text": "Not good at all, screen par scratch thay aur charger bhi kaam nahi kar raha tha.",
+      "normalized": "not good at all screen par scratch thay aur charger bhi kaam nahi kar raha tha",
+      "language": {
+        "tokens": 16,
+        "roman_urdu_tokens": 8,
+        "english_tokens": 7,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.4667,
+        "roman_urdu_ratio": 0.5333,
+        "switch_points": 2,
+        "token_languages": [
+          {
+            "token": "not",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "good",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "at",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "all",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "screen",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "par",
+            "lang": "en",
+            "source": "ambiguous-context",
+            "confidence": 0.7
+          },
+          {
+            "token": "scratch",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "thay",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aur",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "charger",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "bhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "kaam",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "nahi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "kar",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "raha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "tha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -0.407,
+        "raw_score": -1.08,
+        "sentiment_tokens": 1,
+        "contributions": [
+          {
+            "token": "good",
+            "base": 1.2,
+            "multiplier": 1.0,
+            "negated": true,
+            "final": -1.08
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "not good at all, اسکرین پر scratch تھے اور چارجر بھی کام نہیں کر رہا تھا.",
+        "known_words": 11,
+        "unknown_words": 5,
+        "coverage": 0.6875,
+        "unknown": [
+          "not",
+          "good",
+          "at",
+          "all",
+          "scratch"
+        ]
+      }
+    },
+    {
+      "id": "14",
+      "text": "Sasta bhi hai aur mazboot bhi, is price mein behtareen deal hai.",
+      "normalized": "sasta bhi hai aur mazboot bhi is price mein behtareen deal hai",
+      "language": {
+        "tokens": 12,
+        "roman_urdu_tokens": 10,
+        "english_tokens": 2,
+        "unknown_tokens": 0,
+        "code_switch_ratio": 0.1667,
+        "roman_urdu_ratio": 0.8333,
+        "switch_points": 4,
+        "token_languages": [
+          {
+            "token": "sasta",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aur",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "mazboot",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "is",
+            "lang": "ur",
+            "source": "ambiguous-context",
+            "confidence": 0.7
+          },
+          {
+            "token": "price",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "mein",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "behtareen",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "deal",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9329,
+        "raw_score": 4.2,
+        "sentiment_tokens": 3,
+        "contributions": [
+          {
+            "token": "sasta",
+            "base": 0.9,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 0.9
+          },
+          {
+            "token": "mazboot",
+            "base": 1.3,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 1.3
+          },
+          {
+            "token": "behtareen",
+            "base": 2.0,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 2.0
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "سستا بھی ہے اور مضبوط بھی, اس price میں بہترین deal ہے.",
+        "known_words": 10,
+        "unknown_words": 2,
+        "coverage": 0.8333,
+        "unknown": [
+          "price",
+          "deal"
+        ]
+      }
+    },
+    {
+      "id": "15",
+      "text": "Mujhe ye wala design pasand nahi aaya, doosra dikha dein please.",
+      "normalized": "mujhe ye wala design pasand nahi aaya doosra dikha dein please",
+      "language": {
+        "tokens": 11,
+        "roman_urdu_tokens": 8,
+        "english_tokens": 2,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.2,
+        "roman_urdu_ratio": 0.8,
+        "switch_points": 3,
+        "token_languages": [
+          {
+            "token": "mujhe",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "ye",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "wala",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "design",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "pasand",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "nahi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aaya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "doosra",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "dikha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "dein",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "please",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4366,
+        "raw_score": -1.17,
+        "sentiment_tokens": 1,
+        "contributions": [
+          {
+            "token": "pasand",
+            "base": 1.3,
+            "multiplier": 1.0,
+            "negated": true,
+            "final": -1.17
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "mujhe یہ والا design پسند نہیں آیا, doosra dikha dein please.",
+        "known_words": 5,
+        "unknown_words": 6,
+        "coverage": 0.4545,
+        "unknown": [
+          "mujhe",
+          "design",
+          "doosra",
+          "dikha",
+          "dein",
+          "please"
+        ]
+      }
+    },
+    {
+      "id": "16",
+      "text": "Customer support ka jawab bohat der se aaya, pareshan ho gaya tha main.",
+      "normalized": "customer support ka jawab bohat der se aaya pareshan ho gaya tha main",
+      "language": {
+        "tokens": 13,
+        "roman_urdu_tokens": 12,
+        "english_tokens": 1,
+        "unknown_tokens": 0,
+        "code_switch_ratio": 0.0769,
+        "roman_urdu_ratio": 0.9231,
+        "switch_points": 2,
+        "token_languages": [
+          {
+            "token": "customer",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "support",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "ka",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "jawab",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bohat",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "der",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "se",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aaya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "pareshan",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ho",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "gaya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "tha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "main",
+            "lang": "ur",
+            "source": "ambiguous-context",
+            "confidence": 0.7
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -0.7699,
+        "raw_score": -2.55,
+        "sentiment_tokens": 2,
+        "contributions": [
+          {
+            "token": "der",
+            "base": -0.7,
+            "multiplier": 1.5,
+            "negated": false,
+            "final": -1.05
+          },
+          {
+            "token": "pareshan",
+            "base": -1.5,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": -1.5
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "کسٹمر support کا جواب بہت دیر سے آیا, پریشان ہو گیا تھا میں.",
+        "known_words": 12,
+        "unknown_words": 1,
+        "coverage": 0.9231,
+        "unknown": [
+          "support"
+        ]
+      }
+    },
+    {
+      "id": "17",
+      "text": "Excellent value for money, bilkul waisa hi hai jaisa tasveer mein dikhaya tha.",
+      "normalized": "excellent value for money bilkul waisa hi hai jaisa tasveer mein dikhaya tha",
+      "language": {
+        "tokens": 13,
+        "roman_urdu_tokens": 9,
+        "english_tokens": 4,
+        "unknown_tokens": 0,
+        "code_switch_ratio": 0.3077,
+        "roman_urdu_ratio": 0.6923,
+        "switch_points": 1,
+        "token_languages": [
+          {
+            "token": "excellent",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "value",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "for",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "money",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "bilkul",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "waisa",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "jaisa",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "tasveer",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "mein",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "dikhaya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "tha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 0.664,
+        "raw_score": 2.0,
+        "sentiment_tokens": 1,
+        "contributions": [
+          {
+            "token": "excellent",
+            "base": 2.0,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 2.0
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "excellent value for money, بالکل waisa hi ہے jaisa تصویر میں dikhaya تھا.",
+        "known_words": 5,
+        "unknown_words": 8,
+        "coverage": 0.3846,
+        "unknown": [
+          "excellent",
+          "value",
+          "for",
+          "money",
+          "waisa",
+          "hi",
+          "jaisa",
+          "dikhaya"
+        ]
+      }
+    },
+    {
+      "id": "18",
+      "text": "Aaj bohat garmi hai, bijli bhi baar baar ja rahi hai. Tang aa gaya hoon.",
+      "normalized": "aaj bohat garmi hai bijli bhi baar baar ja rahi hai tang aa gaya hoon",
+      "language": {
+        "tokens": 15,
+        "roman_urdu_tokens": 13,
+        "english_tokens": 0,
+        "unknown_tokens": 2,
+        "code_switch_ratio": 0.0,
+        "roman_urdu_ratio": 1.0,
+        "switch_points": 0,
+        "token_languages": [
+          {
+            "token": "aaj",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bohat",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "garmi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bijli",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "baar",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "baar",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ja",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "rahi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "tang",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "aa",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.65
+          },
+          {
+            "token": "gaya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hoon",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4136,
+        "raw_score": -1.1,
+        "sentiment_tokens": 1,
+        "contributions": [
+          {
+            "token": "tang",
+            "base": -1.1,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": -1.1
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "آج بہت garmi ہے, bijli بھی baar baar ja رہی ہے. tang aa گیا hoon.",
+        "known_words": 7,
+        "unknown_words": 8,
+        "coverage": 0.4667,
+        "unknown": [
+          "garmi",
+          "bijli",
+          "baar",
+          "baar",
+          "ja",
+          "tang",
+          "aa",
+          "hoon"
+        ]
+      }
+    },
+    {
+      "id": "19",
+      "text": "Khana garam aur meetha tha, service bhi achi thi. Dobara zaroor aayein ge.",
+      "normalized": "khana garam aur meetha tha service bhi achi thi dobara zaroor aayein ge",
+      "language": {
+        "tokens": 13,
+        "roman_urdu_tokens": 13,
+        "english_tokens": 0,
+        "unknown_tokens": 0,
+        "code_switch_ratio": 0.0,
+        "roman_urdu_ratio": 1.0,
+        "switch_points": 0,
+        "token_languages": [
+          {
+            "token": "khana",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "garam",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aur",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "meetha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "tha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "service",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "achi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "thi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "dobara",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "zaroor",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aayein",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.85
+          },
+          {
+            "token": "ge",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6858,
+        "raw_score": 2.1,
+        "sentiment_tokens": 2,
+        "contributions": [
+          {
+            "token": "meetha",
+            "base": 0.9,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 0.9
+          },
+          {
+            "token": "achi",
+            "base": 1.2,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 1.2
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "کھانا گرم اور میٹھا تھا, سروس بھی اچھی تھی. dobara ضرور aayein ge.",
+        "known_words": 10,
+        "unknown_words": 3,
+        "coverage": 0.7692,
+        "unknown": [
+          "dobara",
+          "aayein",
+          "ge"
+        ]
+      }
+    },
+    {
+      "id": "20",
+      "text": "Ye wala model purana hai, naya wala is se bohat behtar hai.",
+      "normalized": "ye wala model purana hai naya wala is se bohat behtar hai",
+      "language": {
+        "tokens": 12,
+        "roman_urdu_tokens": 10,
+        "english_tokens": 1,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.0909,
+        "roman_urdu_ratio": 0.9091,
+        "switch_points": 2,
+        "token_languages": [
+          {
+            "token": "ye",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "wala",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "model",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "purana",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "naya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "wala",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "is",
+            "lang": "ur",
+            "source": "ambiguous-context",
+            "confidence": 0.7
+          },
+          {
+            "token": "se",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bohat",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "behtar",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5784,
+        "raw_score": 1.65,
+        "sentiment_tokens": 1,
+        "contributions": [
+          {
+            "token": "behtar",
+            "base": 1.1,
+            "multiplier": 1.5,
+            "negated": false,
+            "final": 1.65
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "یہ والا model پرانا ہے, نیا والا اس سے بہت بہتر ہے.",
+        "known_words": 11,
+        "unknown_words": 1,
+        "coverage": 0.9167,
+        "unknown": [
+          "model"
+        ]
+      }
+    },
+    {
+      "id": "21",
+      "text": "Shukriya bhai, aap ki madad se kaam ho gaya. Allah hafiz!",
+      "normalized": "shukriya bhai aap ki madad se kaam ho gaya allah hafiz",
+      "language": {
+        "tokens": 11,
+        "roman_urdu_tokens": 10,
+        "english_tokens": 0,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.0,
+        "roman_urdu_ratio": 1.0,
+        "switch_points": 0,
+        "token_languages": [
+          {
+            "token": "shukriya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bhai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aap",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ki",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "madad",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "se",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "kaam",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ho",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "gaya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "allah",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "hafiz",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4462,
+        "raw_score": 1.2,
+        "sentiment_tokens": 1,
+        "contributions": [
+          {
+            "token": "shukriya",
+            "base": 1.2,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 1.2
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "شکریہ بھائی, آپ کی مدد سے کام ہو گیا. allah حافظ!",
+        "known_words": 10,
+        "unknown_words": 1,
+        "coverage": 0.9091,
+        "unknown": [
+          "allah"
+        ]
+      }
+    },
+    {
+      "id": "22",
+      "text": "Quality theek hai lekin size chota nikla, exchange karwana pare ga.",
+      "normalized": "quality theek hai lekin size chota nikla exchange karwana pare ga",
+      "language": {
+        "tokens": 11,
+        "roman_urdu_tokens": 9,
+        "english_tokens": 1,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.1,
+        "roman_urdu_ratio": 0.9,
+        "switch_points": 1,
+        "token_languages": [
+          {
+            "token": "quality",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "theek",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.75
+          },
+          {
+            "token": "hai",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "lekin",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "size",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "chota",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "nikla",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "exchange",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "karwana",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "pare",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ga",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3095,
+        "raw_score": 0.8,
+        "sentiment_tokens": 1,
+        "contributions": [
+          {
+            "token": "theek",
+            "base": 0.8,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 0.8
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "کوالٹی ٹھیک ہے لیکن سائز چھوٹا nikla, exchange karwana pare ga.",
+        "known_words": 6,
+        "unknown_words": 5,
+        "coverage": 0.5455,
+        "unknown": [
+          "nikla",
+          "exchange",
+          "karwana",
+          "pare",
+          "ga"
+        ]
+      }
+    },
+    {
+      "id": "23",
+      "text": "Wahiyat experience tha, rude staff aur ganda mahol. Kabhi nahi jaoon ga.",
+      "normalized": "wahiyat experience tha rude staff aur ganda mahol kabhi nahi jaoon ga",
+      "language": {
+        "tokens": 12,
+        "roman_urdu_tokens": 8,
+        "english_tokens": 2,
+        "unknown_tokens": 2,
+        "code_switch_ratio": 0.2,
+        "roman_urdu_ratio": 0.8,
+        "switch_points": 2,
+        "token_languages": [
+          {
+            "token": "wahiyat",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "experience",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "tha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "rude",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "staff",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "aur",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ganda",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "mahol",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "kabhi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "nahi",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "jaoon",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "ga",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -0.964,
+        "raw_score": -5.0,
+        "sentiment_tokens": 3,
+        "contributions": [
+          {
+            "token": "wahiyat",
+            "base": -1.9,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": -1.9
+          },
+          {
+            "token": "rude",
+            "base": -1.6,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": -1.6
+          },
+          {
+            "token": "ganda",
+            "base": -1.5,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": -1.5
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "wahiyat experience تھا, rude staff اور گندا mahol. kabhi نہیں jaoon ga.",
+        "known_words": 4,
+        "unknown_words": 8,
+        "coverage": 0.3333,
+        "unknown": [
+          "wahiyat",
+          "experience",
+          "rude",
+          "staff",
+          "mahol",
+          "kabhi",
+          "jaoon",
+          "ga"
+        ]
+      }
+    },
+    {
+      "id": "24",
+      "text": "Match bohat dilchasp tha, aakhri over mein maza aa gaya!",
+      "normalized": "match bohat dilchasp tha aakhri over mein maza aa gaya",
+      "language": {
+        "tokens": 10,
+        "roman_urdu_tokens": 8,
+        "english_tokens": 1,
+        "unknown_tokens": 1,
+        "code_switch_ratio": 0.1111,
+        "roman_urdu_ratio": 0.8889,
+        "switch_points": 2,
+        "token_languages": [
+          {
+            "token": "match",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "bohat",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "dilchasp",
+            "lang": "unknown",
+            "source": "unknown",
+            "confidence": 0.0
+          },
+          {
+            "token": "tha",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aakhri",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "over",
+            "lang": "en",
+            "source": "lexicon",
+            "confidence": 0.95
+          },
+          {
+            "token": "mein",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "maza",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          },
+          {
+            "token": "aa",
+            "lang": "ur",
+            "source": "char-cues",
+            "confidence": 0.65
+          },
+          {
+            "token": "gaya",
+            "lang": "ur",
+            "source": "lexicon",
+            "confidence": 0.97
+          }
+        ]
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8565,
+        "raw_score": 3.2,
+        "sentiment_tokens": 2,
+        "contributions": [
+          {
+            "token": "dilchasp",
+            "base": 1.2,
+            "multiplier": 1.5,
+            "negated": false,
+            "final": 1.8
+          },
+          {
+            "token": "maza",
+            "base": 1.4,
+            "multiplier": 1.0,
+            "negated": false,
+            "final": 1.4
+          }
+        ]
+      },
+      "transliteration": {
+        "urdu_text": "match بہت dilchasp تھا, آخری over میں مزہ aa گیا!",
+        "known_words": 6,
+        "unknown_words": 4,
+        "coverage": 0.6,
+        "unknown": [
+          "match",
+          "dilchasp",
+          "over",
+          "aa"
+        ]
+      }
+    }
+  ]
+}

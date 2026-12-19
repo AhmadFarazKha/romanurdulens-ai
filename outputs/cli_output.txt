@@ -1,0 +1,9 @@
+Input       : Bohattt acha product hy, lekin delivery achi nahi thi. Very slow service!
+Normalized  : bohat acha product hai lekin delivery achi nahi thi very slow service
+Sentiment   : negative (score -0.30, 3 sentiment tokens)
+  - acha: base +1.2 x1.5 = +1.80
+  - achi: base +1.2 x1.0 negated = -1.08
+  - slow: base -1.0 x1.5 = -1.50
+Language    : 9 Roman Urdu / 3 English / 0 unknown (code-switch 25%, 4 switch points)
+Urdu script : بہت اچھا پروڈکٹ ہے, لیکن ڈیلیوری اچھی نہیں تھی. very slow سروس!
+Coverage    : 83% of words in core dictionary; unknown: very, slow

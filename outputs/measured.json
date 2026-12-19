@@ -1,0 +1,63 @@
+{
+  "sample": "examples/sample_reviews.csv (original fictional sample)",
+  "documents": 24,
+  "sentiment_distribution": {
+    "positive": {
+      "count": 10,
+      "share": 0.4167
+    },
+    "negative": {
+      "count": 9,
+      "share": 0.375
+    },
+    "neutral": {
+      "count": 5,
+      "share": 0.2083
+    }
+  },
+  "mean_sentiment_score": 0.0735,
+  "mean_code_switch_ratio": 0.1166,
+  "total_tokens": 296,
+  "roman_urdu_tokens": 241,
+  "english_tokens": 33,
+  "unknown_tokens": 22,
+  "mean_transliteration_coverage": 0.6683,
+  "top_terms": [
+    {
+      "term": "quality",
+      "count": 5
+    },
+    {
+      "term": "delivery",
+      "count": 3
+    },
+    {
+      "term": "achi",
+      "count": 3
+    },
+    {
+      "term": "theek",
+      "count": 3
+    },
+    {
+      "term": "product",
+      "count": 2
+    },
+    {
+      "term": "jaldi",
+      "count": 2
+    },
+    {
+      "term": "cheez",
+      "count": 2
+    },
+    {
+      "term": "bilkul",
+      "count": 2
+    }
+  ],
+  "batch_runtime_ms": 7.48,
+  "runtime_dependencies": 0,
+  "chart": "sentiment_codeswitch_chart.png",
+  "cli_image": "cli_output.png"
+}
